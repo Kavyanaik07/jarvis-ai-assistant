@@ -1,0 +1,26 @@
+# Virtual Environment
+.venv/
+
+# Environment Variables
+.env
+
+# Python Cache
+__pycache__/
+*.pyc
+*.pyo
+
+# VS Code Settings
+.vscode/
+
+# Temporary Files
+*.log
+*.tmp
+
+# Audio Files
+*.mp3
+voice.mp3
+temp.mp3
+
+# Operating System Files
+.DS_Store
+Thumbs.db
